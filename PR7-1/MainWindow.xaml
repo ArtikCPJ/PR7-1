@@ -1,0 +1,43 @@
+﻿<Window x:Name="Main" x:Class="PR7_1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PR7_1"
+        mc:Ignorable="d"
+        Title="Лечение простуды" Height="480" Width="720" MinWidth="720" MinHeight="480" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Button x:Name="btnPoison" Content="Яд" Margin="20,0,0,58" VerticalAlignment="Bottom" Height="64" Background="#FF14C50F" Foreground="#FF05250A" BorderBrush="Black" FontSize="18" Click="btnPoison_Click" HorizontalAlignment="Left" Width="128">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="5"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button x:Name="btnAntidote" Content="Противоядие" Margin="20,0,0,160" BorderBrush="#FF00FFB3" Background="#FFFFEA00" Foreground="Black" FontSize="18" Click="btnAntidote_Click" Height="64" VerticalAlignment="Bottom" HorizontalAlignment="Left" Width="128">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="5"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button x:Name="btnWater" Content="Вода" Margin="20,0,0,258" VerticalAlignment="Bottom" Height="64" Background="#FF0084FF" BorderBrush="#FF001C3A" FontSize="18" Click="btnWater_Click" HorizontalAlignment="Left" Width="128">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="5"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Label Content="Текущее состояние:" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" FontSize="24"/>
+        <Label x:Name="Status" Content="Болеет" HorizontalAlignment="Left" Margin="10,57,0,0" VerticalAlignment="Top" FontSize="20"/>
+        <Image x:Name="Image" Margin="321,10,9,161" Source="/cold.png"/>
+        <Button Content="Перезапуск" Margin="0,0,21,40" Background="#FFFFDEDE" Foreground="Red" FontSize="14" FontWeight="Bold" BorderBrush="#FFC80707" Click="Button_Click" HorizontalAlignment="Right" Width="100" Height="100" VerticalAlignment="Bottom">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="100"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+
+    </Grid>
+</Window>
